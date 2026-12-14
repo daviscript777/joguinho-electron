@@ -1,0 +1,56 @@
+JOGUINHO ELECTRON — GUIA PARA WINDOWS
+
+O QUE TEM NESTA PASTA
+- index.html: estrutura da tela.
+- style.css: aparência.
+- renderer.js: lógica do jogo.
+- main.js: cria a janela do Electron.
+- preload.js: ponto de comunicação segura, preparado para futuras funções.
+- package.json: dependências, comandos e configuração do instalador.
+
+ANTES DE COMEÇAR
+1. Instale o Node.js na versão LTS: https://nodejs.org/
+2. Extraia este ZIP para uma pasta normal, por exemplo: Documentos\JoguinhoElectron.
+3. Abra essa pasta no Explorador de Arquivos.
+4. Clique na barra de endereço da pasta, digite cmd e pressione Enter.
+
+TESTAR O APP
+No terminal que abriu dentro da pasta, execute:
+
+npm install
+
+Depois:
+
+npm start
+
+A janela do joguinho deverá abrir. Feche-a antes de gerar o instalador.
+
+GERAR O INSTALADOR .EXE
+Execute:
+
+npm run dist
+
+A primeira compilação pode demorar porque o Electron Builder baixa componentes necessários.
+Quando terminar, abra a pasta dist que será criada dentro do projeto.
+Procure o instalador com nome parecido com:
+Joguinho Electron Setup 1.0.0.exe
+
+Dê dois cliques nele para instalar o aplicativo no Windows.
+
+IMPORTANTE
+- Não precisa de GitHub.
+- É necessário internet na primeira instalação das dependências e na compilação.
+- Faça a compilação no Windows para gerar o instalador de Windows.
+- O .exe do instalador é diferente do executável interno do Electron: o instalador coloca o app no computador.
+- Se o Windows SmartScreen mostrar um aviso para um app sem assinatura, isso pode acontecer com programas próprios ainda não assinados. Só execute se você mesmo gerou o arquivo e confia nele.
+
+EXERCÍCIO
+1. Abra index.html e troque o título “Clique Rápido”.
+2. Abra style.css e mude a cor do botão.
+3. Abra renderer.js e mude o tempo de 15 para 30 segundos.
+4. Execute npm start para testar.
+5. Execute npm run dist novamente para gerar a nova versão.
+
+DICA
+Depois de alterar os arquivos, npm start mostra as mudanças sem precisar recompilar o instalador.
+Só gere o instalador novamente quando quiser distribuir a versão atualizada.

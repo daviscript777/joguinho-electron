@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joguinho Electron</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="painel">
+    <div class="etiqueta">MEU PRIMEIRO APP DESKTOP</div>
+    <h1>⚡ Clique Rápido</h1>
+    <p class="subtitulo">Clique no botão o máximo que conseguir em 15 segundos.</p>
+
+    <section class="placar">
+      <div><span>PONTOS</span><strong id="pontos">0</strong></div>
+      <div><span>TEMPO</span><strong id="tempo">15</strong></div>
+      <div><span>RECORDE</span><strong id="recorde">0</strong></div>
+    </section>
+
+    <button id="alvo" disabled>COMEÇAR!</button>
+    <p id="mensagem">Pressione “Começar” para jogar.</p>
+    <button id="reiniciar" class="secundario">Reiniciar partida</button>
+    <footer>Feito com HTML, CSS, JavaScript e Electron.</footer>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>

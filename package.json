@@ -1,0 +1,28 @@
+{
+  "name": "joguinho-electron",
+  "version": "1.0.0",
+  "description": "Mini jogo para aprender a criar um executável com Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.exemplo.joguinho",
+    "productName": "Joguinho Electron",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
